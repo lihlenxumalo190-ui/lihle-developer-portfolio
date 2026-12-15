@@ -1,7 +1,64 @@
-.flet/
-This directory is created by flet run to hold per-project development state. It is local to your machine, safe to delete (it will be recreated on the next run), and git-ignored via the .gitignore next to this file.
-While flet run is active, your app's working directory is storage/data and the three storage locations are exposed to your Python code through the FLET_APP_STORAGE_* environment variables — matching how a packaged app behaves on a device.
-storage/
-data/ (FLET_APP_STORAGE_DATA) — durable application data: databases, settings, user files. This is also the process current working directory, so relative paths (e.g. sqlite3.connect("my.db")) land here. Persists across runs; the equivalent of this dir is preserved across app updates on a device.
-cache/ (FLET_APP_STORAGE_CACHE) — regenerable cache data. The OS may purge the equivalent dir on a device under storage pressure, so only store things you can rebuild.
-temp/ (FLET_APP_STORAGE_TEMP) — throwaway scratch space. Python's tempfile is pointed here too. May be cleared at any time.
+
+# Lihle Nxumalo | Python & Application Developer
+
+Welcome to my software development portfolio!
+
+I am an aspiring software and application developer based in Johannesburg, South Africa.
+
+## Technical Skills
+- Python Programming
+- Object-Oriented Programming
+- Flet Application Development
+- REST API Development
+- HTTP Methods (GET, POST, PUT, DELETE)
+- JSON Data Handling
+- Exception Handling
+- Web Development Fundamentals
+
+## Projects
+
+### 1. Two-View Greeting App
+Python and Flet application featuring:
+- User input
+- Personalised greetings
+- Navigation between screens
+- Input validation
+
+File: main.py
+
+### 2. Bookstore REST API
+Python project demonstrating:
+- Retrieving books
+- Adding books
+- Updating book records
+- Deleting books
+- JSON and HTTP request handling
+
+File: bookstore_api.py
+
+### 3. Music Album Mock API
+Python project demonstrating CRUD operations:
+- GET
+- POST
+- PUT
+- DELETE
+- Deletion verification
+
+File: mockapi.py
+
+## Education & Training
+- University of Johannesburg Business School
+- App Academy Digital Entrepreneurial Development Skills Programme
+- FNB Web Development Training
+- Grade 12 (Matric)
+
+## Career Interests
+- Junior Python Developer
+- Software Developer Intern
+- Application Developer Intern
+- Mobile Application Development Intern
+- Software Testing Intern
+
+## Contact
+Johannesburg, South Africa  
+Email: lihlenxumalo190@gmail.com
